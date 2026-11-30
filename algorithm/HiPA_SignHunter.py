@@ -200,7 +200,7 @@ class SteppableSignHunter(SignHunterOptimizer):
                 yield from self._refresh_cur_g()
 
 
-class HiPA_SignHunter_Test:
+class HiPA_SignHunter:
     def __init__(self, max_query, img_h, img_w, patch_s, fitness, n_warmup=1, early_stop=False,
                  eps=32 / 255, init='clean', predefined_loc=None, min_block=2, split_channels=True,
                  reuse_sign=True, shuffle=True, eps_decay=0.5, eps_min=1 / 255):
