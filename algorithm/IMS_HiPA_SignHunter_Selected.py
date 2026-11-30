@@ -11,7 +11,7 @@ from tqdm import tqdm
 
 from core import Individual
 from utils.evolutionary_algorithms import isBetter
-from algorithm.HiPA_SignHunter_Test import SignHunterOptimizer
+from algorithm.HiPA_SignHunter import SignHunterOptimizer
 
 
 class SteppableSignHunter(SignHunterOptimizer):
